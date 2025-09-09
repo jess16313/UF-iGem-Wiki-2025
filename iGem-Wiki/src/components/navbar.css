@@ -1,0 +1,39 @@
+.navbar{
+    background-color: #00041B;
+    position: sticky;
+    top:0;
+    width:100vw;
+    height:15vh;
+    z-index: 1;
+    justify-content: space-between;
+    display:flex;
+    align-items:center;
+}
+
+.navbar-left .logo{
+    color: #E8E8E8;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    padding-left: 5vw;
+}
+
+.navbar-right ul{
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-right li{
+    margin-right: 1rem;
+}
+.navbar-right a{
+    justify-content: space-between;
+    padding-right: 1rem;
+    color: #5AC3DC;
+}
+
+.navbar-right a:hover{
+    color: #165766;
+}

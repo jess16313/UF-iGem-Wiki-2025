@@ -1,0 +1,76 @@
+#root {
+  text-align: center;
+}
+
+#root {max-width: none; width: 100%;}
+
+body{
+  margin:0
+}
+
+h1, h2, h3, p { margin-block: 0; }
+
+body::-webkit-scrollbar{
+  display: none;
+}
+
+.title-container{
+  z-index: 0;
+  height: 100vh;
+  margin: 0;
+  padding: 2.5rem 5vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #6ad1e3 0%, #3bb7b7 100%);
+}
+
+.title-text {
+  margin: 0;
+}
+
+.bone-model{
+  margin-left: 0;
+  height: 80vh;
+  width: 40vw;
+  display: grid;
+  place-items: center;
+}
+
+.video-container{
+  margin: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: #213547;
+  display: grid;
+  place-items: center;
+}
+
+.video-wrapper{
+  width: 100vw;
+  height: 100vh;
+}
+
+.video-wrapper > div,
+.video-wrapper iframe,
+.video-wrapper video {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.horizontal-scroll{
+  height: 100vh;
+  background-color: #74083E;
+  width: 100vw;
+}
+
+.contact-container{
+  height: 70vh;
+}
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

@@ -1,0 +1,35 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100vw ;
+    height: 100vh;
+    background: radial-gradient( #5aC3DC, #05A69C);
+}
+
+.title-holder {
+    font-family: "aharoni-bold", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    margin: 0;
+    padding: 0;
+    left: 0;
+    top: 0;
+    font-size: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+.title-holder h1{
+    top: 15vh;
+}
+
+.video-container {
+    width: 100vw;
+    height: auto;
+}
+
+.project-summary{
+    justify-content: center;
+    align-items: center;
+}
