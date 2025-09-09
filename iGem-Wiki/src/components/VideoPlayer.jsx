@@ -5,15 +5,12 @@ export default function VideoPlayer() {
     return (
         <div className='video-wrapper'>
             <ReactPlayer
-                url = "/assets/wikivideodraft.mp4"
+                src = "/assets/wikivideodraft.mp4"
                 playing
                 muted
-                playsinline
+                autoPlay
                 width="100%"
                 height="100%"
-                config={{
-                    file: { attributes: { preload: 'auto' } }
-                }}
             />
         </div>
     )
